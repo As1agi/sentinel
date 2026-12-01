@@ -12,7 +12,6 @@ import (
 )
 
 func main() {
-	// Guard execution context against zombie processes or hung packaging utilities
 	ctx, cancel := context.WithTimeout(context.Background(), 15*time.Second)
 	defer cancel()
 
